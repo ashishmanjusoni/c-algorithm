@@ -14,4 +14,5 @@ void radixSort(void *ptr,int lowerBound,int upperBound,int es,int ds,int (*le)(v
 void shellSort(void *ptr,int lb,int ub,int es,int (*p2f)(void *,void *),int *success,int *error);
 void quickSortWithRecursion(void *ptr,int lb,int ub,int es,int (*p2f)(void *,void *),int *success,int *error);
 void mergeSortWithRecursion(void *ptr,int lb,int ub,int es,int (*p2f)(void *,void *),int *success,int *error);
+void radix_sort(int *,int);
 #endif
